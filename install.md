@@ -9,4 +9,4 @@
 
 アップデート
 ==
-1. `install.bat`をダブルクリック
+1. `install.bat`を起動
